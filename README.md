@@ -4,7 +4,7 @@ Mod do gry Orbis. Klawisz G układa stos kamieni tam, gdzie patrzysz. Kopce zost
 
 ## Jak dodać
 
-Mod jest certyfikowany i dołączony do gry: w panelu Mody wystarczy go zaznaczyć.
+Mod jest zweryfikowany i dołączony do gry: w panelu Mody wystarczy go zaznaczyć.
 
 Tę albo inną wersję dodasz też linkiem. W panelu Mody wklej `stmn/orbis-kopce` i wciśnij Dodaj.
 
@@ -14,4 +14,4 @@ To najmniejszy użyteczny mod: klawisz, spojrzenie na ziemię i przedmiot, któr
 
 ## In English
 
-Kopce is a mod for the game Orbis. The G key builds a cairn where you look. Cairns stay on the planet and wait for your return. The mod is certified and ships with the game: tick it in the Mods panel. To add it by link, paste `stmn/orbis-kopce` there.
+Kopce is a mod for the game Orbis. The G key builds a cairn where you look. Cairns stay on the planet and wait for your return. The mod is verified and ships with the game: tick it in the Mods panel. To add it by link, paste `stmn/orbis-kopce` there.
