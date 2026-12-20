@@ -1,0 +1,8 @@
+{
+  "name": "Kopce",
+  "description": "Znacz swoje miejsca stosami kamieni. Klawisz G układa kopiec tam, gdzie patrzysz. Kopce zostają na planecie i czekają, gdy na nią wrócisz.",
+  "author": "Orbis",
+  "version": "1.0",
+  "orbis": 1,
+  "entry": "mod.js"
+}
